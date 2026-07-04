@@ -1,0 +1,198 @@
+<!--
+<p id="aaa">
+    hello
+</p>
+
+<script>
+    var bbb=(document.getElementById("aaa"))
+    console.log(bbb.textContent)
+    bbb.textContent="bye"
+    
+</script>  
+-->
+
+
+<!--<h1 id="title"> Hello World </h1>
+<button onclick="change()">change</button>
+<script>
+    document.getElementById("title")
+    var aaa = title
+    console.log(aaa.textContent)
+    
+    function change()
+    {
+        aaa.textContent="Bye World"
+    }
+</script>
+-->
+
+<!--<input id="num1" value="2">
+<input id="num2" value="4">
+<button onclick="change()">add</button>
+<p  id="aaa">result</p>
+
+<script>
+   var bx1= document.getElementById("num1")
+   var bx2= document.getElementById("num2")
+   var result= document.getElementById("aaa")
+
+   var bx1v= Number(bx1.value)
+   var bx2v= Number(bx2.value)
+
+    var total = bx1v+bx2v 
+    function change()
+    {
+        result.textContent=total
+    }
+   
+    
+</script>
+-->
+
+<!--<h1>Guess the number</h1>
+<input id="gnm">
+<button onclick="check()">check</button>
+<p id="result">Wrong/Right</p>
+<p id="scr">Score:10</p>
+
+<script>
+    var aaa=document.getElementById("gnm")
+    var result=document.getElementById("result")
+    var random=Math.floor(Math.random()*10)+1
+    var score=document.getElementById("scr")
+    var tscore=10
+    function check()
+
+    {
+        var entered = aaa.value
+        if(random==entered)
+            {
+               
+                result.textContent="Right"
+                alert("won!!")
+            }
+            else{
+                tscore=tscore-1
+                score.textContent="Score:"+tscore
+                result.textContent="Wrong"
+            }
+    }
+</script>
+-->
+
+
+
+<!--CSS manipulation
+<style>
+    div{
+        background-color: black;
+        width: 100px;
+        height: 100px;
+        transition: 2s;
+    }
+        .widthmax{
+            width: 900;
+        }
+</style>
+<div id="box"></div>
+<button onclick="change()">Change color</button>
+<script>
+    var box=document.getElementById("box")
+    function change()
+    {
+        box.style.backgroundColor="red"
+        box.setAttribute("class","widthmax")
+    }
+</script>
+-->
+
+
+<!-- Task 1
+<input id="inputbox" onkeyup="prin()">
+<h1 id="result"></h1>
+<script>
+    var box=document.getElementById("inputbox")
+    var result=document.getElementById("result")
+    function prin()
+    {
+        result.textContent=box.value
+    }
+</script>
+-->
+
+
+<!-- Task 2
+<button onclick="change()">Add Hello</button>
+<h1 id="result"></h1>
+
+<script>
+    var resul=document.getElementById("result")
+    function change()
+    {
+       var list=document.createElement("h1")
+       list.textContent="Hello"
+       resul.append(list)
+    }
+</script>
+-->
+
+
+<!--Task 3
+<button id="clr" onclick="prin()">change color</button>
+
+<script>
+    var box=document.getElementById("clr")
+    function prin()
+    {
+        box.style.backgroundColor="red"
+    }
+</script>
+-->
+
+
+<!-- Task 4
+<h1 id="result"></h1>
+<button onclick="change(event)">John</button>
+<button onclick="change(event)">Siva</button>
+<button onclick="change(event)">Jeeva</button>
+<script>
+    var result=document.getElementById("result")
+    function change(event)
+    {
+        result.textContent=event.target.textContent
+    }
+</script>
+-->
+
+<!--
+<h1 onclick="dlt(event)">one</h1>
+<h1 onclick="dlt(event)">two</h1>
+<h1 onclick="dlt(event)">three</h1>
+<h1 onclick="dlt(event)">four</h1>
+<h1 onclick="dlt(event)">five</h1>
+<h1 onclick="dlt(event)">six</h1>
+<h1 onclick="dlt(event)">seven</h1>
+<script>
+    function dlt(event)
+    {
+        event.target.remove()
+    }
+</script>
+-->
+
+
+<!--insert element-->
+<!--
+<div>
+    <h1>Jeeva</h1>
+    <h1>Siva</h1>
+</div>
+
+<script>
+    var div=document.querySelector("div")
+    var h1=document.createElement("h1")
+    h1.textContent="Hello"
+    div.insertAdjacentElement("afterend",h1)
+</script>
+-->
+

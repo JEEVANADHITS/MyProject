@@ -1,0 +1,22 @@
+<input id="input">
+<button onclick="add()">Add</button>
+<ul id="Lc">
+    <li>Hello
+        <button onclick="dlti(event)">Delete</button>
+    </li>
+</ul>
+<script>
+    var input=document.getElementById("input")
+    var ul=document.getElementById("Lc")
+    function add()
+    {
+        var listi=document.createElement("li")
+        listi.innerHTML=input.value + "<button onclick='dlti(event)'>Delete</button>"
+        ul.append(listi)
+    }
+
+    function dlti(event)
+    {
+        event.target.parentElement.remove()
+    }
+</script>
